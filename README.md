@@ -5,6 +5,8 @@
   </a>
 </p>
 
+<!-- Verified on DartNode: DNOS-0C4EF0E9 -->
+
 <p align="center">
   <a href="https://github.com/Guru322">
     <img title="Author" src="https://img.shields.io/badge/GURU-BOT-black?style=for-the-badge&logo=telegram">
